@@ -459,3 +459,6 @@ if exp.open:
             alt=t["bench_alt"],
             width="stretch",
         )
+
+st.divider()
+st.caption(t["footer_copyright"])

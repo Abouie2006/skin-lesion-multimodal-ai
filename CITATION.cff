@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "All rights reserved. If referencing this work for academic or recruitment review, please cite the author below."
+title: "Multimodal Skin Lesion Triage & Explainable AI (Grad-CAM)"
+authors:
+  - family-names: "Abouie"
+    alias: "Abouie2006"
+date-released: "2026-12-27"
+url: "https://github.com/Abouie2006/skin-lesion-multimodal-ai"
+repository-code: "https://github.com/Abouie2006/skin-lesion-multimodal-ai"
+license: "LicenseRef-AllRightsReserved"
+keywords:
+  - medical-ai
+  - skin-cancer
+  - multimodal-deep-learning
+  - explainable-ai
+  - grad-cam
+  - pytorch
+  - streamlit

@@ -1,0 +1,25 @@
+Copyright (c) 2026 Abouie (https://github.com/Abouie2006). All Rights Reserved.
+
+PROPRIETARY PORTFOLIO & ACADEMIC EVALUATION LICENSE
+
+1. Read-Only Evaluation Grant
+Permission is granted solely to view and inspect the source code, documentation,
+and visual outputs of this repository on GitHub for academic review, research
+verification, and technical recruitment evaluation.
+
+2. Strict Prohibitions
+No part of this software, source code, trained model weights, architecture
+pipeline, figures, or documentation may be copied, cloned for redistribution,
+forked for derivative works, modified, sublicensed, sold, or used for any
+commercial, clinical, or academic submission purpose without explicit prior
+written permission from the copyright holder (Abouie, @Abouie2006).
+
+3. Enforcement & Attribution
+Unauthorized reproduction, plagiarism, or redistribution constitutes copyright
+infringement and is subject to takedown under international copyright treaties
+and the GitHub DMCA Takedown Policy.
+
+4. Dataset Notice & Medical Disclaimer
+Training benchmark data derives from the public HAM10000 dataset (Tschandl et al.,
+Scientific Data, 2018) under its respective academic terms. This software is
+provided "AS IS" without warranty of any kind and is NOT a medical device.

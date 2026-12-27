@@ -158,6 +158,7 @@ UI_TEXT: dict[str, dict[str, str]] = {
         "bench_alt": "Held-out test set benchmark comparing classical baselines and multimodal EfficientNet-B0",
         "samples_source_note": "Showing bundled cloud demo samples (1 unseen test case per class).",
         "local_source_note": "Showing held-out test cases directly from the local HAM10000 split.",
+        "footer_copyright": "© 2026 Abouie (@Abouie2006) — All Rights Reserved. Evaluation & portfolio viewing only; unauthorized copying or redistribution is prohibited.",
     },
     "fa": {
         "page_title": "تریاژ هوشمند ضایعات پوستی و توضیح‌پذیری بصری",
@@ -240,6 +241,7 @@ UI_TEXT: dict[str, dict[str, str]] = {
         "bench_alt": "جدول مقایسه مدل‌های پایه کلاسیک با مدل عمیق چندوجهی EfficientNet-B0 روی دیتای تست مستقل",
         "samples_source_note": "در حال نمایش نمونه‌های دموی ابری (۱ تصویر تست دیده‌نشده از هر کلاس).",
         "local_source_note": "در حال نمایش نمونه‌های تست واقعی از دیتاست محلی HAM10000.",
+        "footer_copyright": "© ۲۰۲۶ کلیه حقوق مادی و معنوی این پروژه متعلق به Abouie (@Abouie2006) است — صرفاً جهت مشاهده و ارزیابی تخصصی؛ هرگونه کپی‌برداری یا بازنشر بدون اجازه کتبی ممنوع است.",
     },
 }
 

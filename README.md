@@ -5,6 +5,8 @@
 [![timm](https://img.shields.io/badge/Backbone-EfficientNet--B0-2a9d8f.svg)](https://huggingface.co/docs/timm)
 [![Streamlit App](https://img.shields.io/badge/Demo-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 [![XAI](https://img.shields.io/badge/Explainability-Grad--CAM-264653.svg)](https://github.com/jacobgil/pytorch-grad-cam)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-8b0000.svg)](LICENSE)
+[![Author](https://img.shields.io/badge/Author-%40Abouie2006-181717.svg?logo=github)](https://github.com/Abouie2006)
 
 An end-to-end, leakage-free **multimodal medical computer vision** pipeline that fuses dermatoscopic imagery (**EfficientNet-B0**) with patient clinical metadata (*age, sex, anatomical site*) to triage **7 pigmented skin lesion categories** on the **HAM10000** benchmark — paired with **Grad-CAM** visual explanations and an interactive **Streamlit** clinical demo.
 
@@ -152,3 +154,11 @@ The app features a **1-click English / Persian (`فارسی`) language switcher*
 ## Dataset Citation
 
 Tschandl, P., Rosendahl, C., & Kittler, H. (2018). *The HAM10000 dataset, a large collection of multi-source dermatoscopic images of common pigmented skin lesions.* **Scientific Data**, 5, 180161. [DOI: 10.1038/sdata.2018.161](https://doi.org/10.1038/sdata.2018.161)
+
+---
+
+## Copyright & Intellectual Property (`All Rights Reserved`)
+
+Copyright © 2026 **Abouie** ([@Abouie2006](https://github.com/Abouie2006)). **All Rights Reserved.**
+
+This repository is made publicly visible **solely for read-only academic review, technical verification, and recruitment evaluation**. Copying, redistributing, modifying, or repurposing any source code, trained weights, documentation, or visual artifacts without prior written permission from the author is strictly prohibited. See [`LICENSE`](LICENSE), [`CITATION.cff`](CITATION.cff), and [`SECURITY.md`](SECURITY.md) for full terms.
