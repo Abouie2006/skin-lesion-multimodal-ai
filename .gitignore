@@ -1,0 +1,29 @@
+# Legacy V1 files (kept locally, excluded from GitHub)
+archive_v1/
+
+# Raw and processed dataset files (download via Kaggle/ISIC script)
+data/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Model checkpoints (keep only the deployed inference artifacts)
+outputs/models/*.pth
+outputs/models/*.pt
+!outputs/models/best_multimodal_model.pt
+!outputs/models/tabular_preprocessor.joblib
+*.ckpt
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

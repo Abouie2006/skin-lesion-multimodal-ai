@@ -1,0 +1,8 @@
+lesion_id,image_id,image_path,dx,label_idx,age,sex,localization
+HAM_0001922,ISIC_0031874,assets/demo_samples/ISIC_0031874.jpg,akiec,0,65.0,female,face
+HAM_0005058,ISIC_0026324,assets/demo_samples/ISIC_0026324.jpg,bcc,1,85.0,female,face
+HAM_0002299,ISIC_0032013,assets/demo_samples/ISIC_0032013.jpg,bkl,2,75.0,female,face
+HAM_0000827,ISIC_0025223,assets/demo_samples/ISIC_0025223.jpg,df,3,60.0,male,upper extremity
+HAM_0006975,ISIC_0024967,assets/demo_samples/ISIC_0024967.jpg,mel,4,60.0,male,back
+HAM_0000526,ISIC_0029997,assets/demo_samples/ISIC_0029997.jpg,nv,5,5.0,male,upper extremity
+HAM_0006280,ISIC_0027937,assets/demo_samples/ISIC_0027937.jpg,vasc,6,70.0,male,trunk

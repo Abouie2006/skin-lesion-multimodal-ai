@@ -1,0 +1,2 @@
+modality,model,balanced_accuracy,macro_f1,macro_roc_auc,melanoma_recall,accuracy
+Multimodal Deep Learning,EfficientNet-B0 + Clinical MLP (Epoch 9),0.7110021061821438,0.6614796839199206,0.9513024893066934,0.5675675675675675,0.8063872255489022
